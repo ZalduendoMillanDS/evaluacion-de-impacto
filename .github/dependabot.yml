@@ -1,0 +1,9 @@
+# Dependabot sólo vigila las acciones de GitHub de los workflows.
+# Las librerías de Python están fijadas a propósito (requirements.txt) para que las cifras
+# del cuaderno se reproduzcan al decimal, así que no se actualizan automáticamente.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"

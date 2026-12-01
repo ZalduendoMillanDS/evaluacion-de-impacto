@@ -1,0 +1,5 @@
+#!/bin/sh
+# Antes de cada commit, revisa los archivos preparados con la comprobación de seguridad.
+# Se activa una sola vez, desde la raíz del repositorio, con:
+#     git config core.hooksPath .githooks
+exec sh scripts/comprobar_seguridad.sh --staged

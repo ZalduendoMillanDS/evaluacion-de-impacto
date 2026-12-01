@@ -1,0 +1,9 @@
+# Finales de línea de Linux en el repositorio aunque se trabaje desde Windows
+* text=auto eol=lf
+*.sh text eol=lf
+.githooks/* text eol=lf
+*.ipynb text eol=lf
+
+# Binarios
+*.png binary
+*.jpg binary

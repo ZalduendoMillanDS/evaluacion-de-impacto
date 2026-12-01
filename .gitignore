@@ -1,0 +1,28 @@
+# Documentos y hojas de cálculo (guardan autor, usuario de Windows y rutas)
+*.xlsx
+*.xlsm
+*.xls
+*.docx
+*.doc
+*.pptx
+*.pdf
+
+# Secretos y datos privados
+.env
+.env.*
+*.pem
+*.key
+.patrones_privados
+
+# Python y Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
